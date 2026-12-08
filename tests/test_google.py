@@ -1,5 +1,5 @@
 from selenium import webdriver
-from utils.logger import logger
+from utilities.logger import logger
 
 def test_google():
 
