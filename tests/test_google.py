@@ -1,20 +1,26 @@
 from selenium import webdriver
-from utilities.logger import logger
+from utils.logger import logger
 
 def test_google():
 
-    logger.info("Launching browser")
+    logger.info("Test Started")
 
     driver = webdriver.Chrome()
 
-    logger.info("Opening Google")
+    logger.info("Browser Launched")
 
     driver.get("https://www.google.com")
 
-    logger.info("Checking title")
+    logger.info("Google Opened")
 
-    assert "Google" in driver.title
+    title = driver.title
 
-    logger.info("Test Passed")
+    logger.info(f"Page title is: {title}")
+
+    assert "Google" in title
+
+    logger.info("Assertion Passed")
 
     driver.quit()
+
+    logger.info("Browser Closed")
