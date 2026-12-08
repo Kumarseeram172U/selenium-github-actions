@@ -36,4 +36,4 @@ jobs:
         if: always()
         with:
           name: logs
-          path: automation.log
+          path: logs/automation.log
