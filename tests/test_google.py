@@ -6,6 +6,6 @@ def test_google():
 
     driver.get("https://www.google.com")
 
-    assert "Google" in driver.title
+    assert "Yahoo" in driver.title
 
     driver.quit()
